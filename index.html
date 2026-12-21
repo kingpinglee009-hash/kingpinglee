@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Design Portfolio</title>
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #f6f5f1;
+  color: #25251f;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 25px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 18px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #555;
+  font-size: 13px;
+}
+
+.hero {
+  padding: 110px 0 90px;
+}
+
+.hero p {
+  color: #888;
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 8vw, 85px);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -4px;
+}
+
+.hero h1 span {
+  color: #a6aa91;
+}
+
+.intro {
+  margin-top: 30px;
+  color: #777;
+  line-height: 2;
+  max-width: 480px;
+}
+
+section {
+  padding: 65px 0;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 35px;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px 25px;
+}
+
+.project img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  display: block;
+}
+
+.project h3 {
+  margin-top: 15px;
+  font-size: 17px;
+  font-weight: 400;
+}
+
+.project p {
+  margin-top: 8px;
+  color: #888;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.about {
+  border-top: 1px solid #ddd;
+}
+
+.about p {
+  color: #777;
+  line-height: 2;
+  max-width: 600px;
+}
+
+.contact {
+  border-top: 1px solid #ddd;
+}
+
+.contact h2 {
+  font-size: 48px;
+  font-weight: 400;
+}
+
+.contact a {
+  display: inline-block;
+  margin-top: 30px;
+  color: #555;
+}
+
+footer {
+  border-top: 1px solid #ddd;
+  padding: 25px 0;
+  color: #999;
+  font-size: 12px;
+}
+
+@media(max-width:650px) {
+  .projects {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 75px 0;
+  }
+
+  nav a {
+    margin-left: 8px;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+  <div class="logo">YOUR NAME.</div>
+  <nav>
+    <a href=" ">WORK</a >
+    <a href="#about">ABOUT</a >
+    <a href="#contact">CONTACT</a >
+  </nav>
+</header>
+
+<div class="hero">
+  <p>DESIGN PORTFOLIO · 2026</p >
+  <h1>Ideas into<br>meaningful<br>design<span>.</span></h1>
+  <div class="intro">
+    你好，我是你的名字。<br>
+    一名热爱视觉表达与创意设计的设计师。
+    这里展示我的设计作品与创作过程。
+  </div>
+</div>
+
+<section id="work">
+  <h2 class="section-title">Selected Works</h2>
+
+  <div class="projects">
+
+    <div class="project">
+      < img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900" alt="项目一">
+      <h3>Brand Identity</h3>
+      <p>品牌视觉设计 · 2026</p >
+    </div>
+
+    <div class="project">
+      < img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=900" alt="项目二">
+      <h3>Visual Design</h3>
+      <p>平面视觉设计 · 2025</p >
+    </div>
+
+    <div class="project">
+      < img src="https://images.unsplash.com/photo-1559028006-448665bd7c7f?w=900" alt="项目三">
+      <h3>Editorial Design</h3>
+      <p>编辑与排版设计 · 2025</p >
+    </div>
+
+    <div class="project">
+      < img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=900" alt="项目四">
+      <h3>Creative Project</h3>
+      <p>创意设计 · 2024</p >
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2 class="section-title">About Me</h2>
+  <p>
+    我是一名专注于视觉设计与创意表达的设计师。
+    擅长品牌视觉、平面设计与版式设计。
+    希望通过设计传递美感与价值。
+  </p >
+</section>
+
+<section class="contact" id="contact">
+  <h2>Let's work<br>together.</h2>
+  <a href="mailto:your@email.com">
+    your@email.com
+  </a >
+</section>
+
+<footer>
+  © 2026 YOUR NAME. ALL RIGHTS RESERVED.
+</footer>
+
+</div>
+</body>
+</html>
