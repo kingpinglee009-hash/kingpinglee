@@ -1,235 +1,158 @@
+
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Design Portfolio</title>
+<title>李健萍 | 设计作品集</title>
 <style>
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  background:#f8f7f4;
+  color:#222;
+  font-family:"PingFang SC","Microsoft YaHei",sans-serif;
 }
-
-body {
-  background: #f6f5f1;
-  color: #25251f;
-  font-family: Arial, sans-serif;
+header{
+  padding:35px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #ddd;
 }
-
-.container {
-  max-width: 1100px;
-  margin: auto;
-  padding: 40px 25px;
+.logo{font-size:23px;letter-spacing:4px}
+nav a{
+  color:#333;text-decoration:none;
+  margin-left:25px;font-size:13px;
 }
-
-header {
-  display: flex;
-  justify-content: space-between;
-  padding-bottom: 25px;
-  border-bottom: 1px solid #ddd;
+.hero{padding:110px 8% 90px}
+.hero small{letter-spacing:3px;color:#888}
+.hero h1{
+  font-size:clamp(48px,9vw,100px);
+  font-weight:400;margin:25px 0;
+  letter-spacing:5px;
 }
-
-.logo {
-  font-size: 18px;
-  letter-spacing: 3px;
-  font-weight: bold;
+.hero p{color:#777;line-height:2}
+section{padding:65px 8%}
+.section-title{
+  font-size:30px;font-weight:400;
+  margin-bottom:35px;
 }
-
-nav a {
-  margin-left: 20px;
-  text-decoration: none;
-  color: #555;
-  font-size: 13px;
+.projects{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:35px 25px;
 }
-
-.hero {
-  padding: 110px 0 90px;
+.project img{
+  width:100%;aspect-ratio:4/3;
+  object-fit:cover;background:#e8e5df;
+  display:block;
 }
-
-.hero p {
-  color: #888;
-  letter-spacing: 3px;
-  font-size: 12px;
-  margin-bottom: 25px;
+.project h3{
+  font-size:18px;font-weight:400;
+  margin-top:15px;
 }
-
-.hero h1 {
-  font-size: clamp(48px, 8vw, 85px);
-  font-weight: 400;
-  line-height: 1.1;
-  letter-spacing: -4px;
+.project p{font-size:13px;color:#999;margin-top:8px}
+.about{background:#eeece6;line-height:2}
+.about h2{font-size:30px;font-weight:400;margin-bottom:20px}
+footer{
+  padding:60px 8%;background:#222;color:#fff;
 }
-
-.hero h1 span {
-  color: #a6aa91;
-}
-
-.intro {
-  margin-top: 30px;
-  color: #777;
-  line-height: 2;
-  max-width: 480px;
-}
-
-section {
-  padding: 65px 0;
-}
-
-.section-title {
-  font-size: 32px;
-  font-weight: 400;
-  margin-bottom: 35px;
-}
-
-.projects {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 35px 25px;
-}
-
-.project img {
-  width: 100%;
-  aspect-ratio: 4/3;
-  object-fit: cover;
-  display: block;
-}
-
-.project h3 {
-  margin-top: 15px;
-  font-size: 17px;
-  font-weight: 400;
-}
-
-.project p {
-  margin-top: 8px;
-  color: #888;
-  font-size: 12px;
-  letter-spacing: 1px;
-}
-
-.about {
-  border-top: 1px solid #ddd;
-}
-
-.about p {
-  color: #777;
-  line-height: 2;
-  max-width: 600px;
-}
-
-.contact {
-  border-top: 1px solid #ddd;
-}
-
-.contact h2 {
-  font-size: 48px;
-  font-weight: 400;
-}
-
-.contact a {
-  display: inline-block;
-  margin-top: 30px;
-  color: #555;
-}
-
-footer {
-  border-top: 1px solid #ddd;
-  padding: 25px 0;
-  color: #999;
-  font-size: 12px;
-}
-
-@media(max-width:650px) {
-  .projects {
-    grid-template-columns: 1fr;
-  }
-
-  .hero {
-    padding: 75px 0;
-  }
-
-  nav a {
-    margin-left: 8px;
-  }
+footer h2{font-size:30px;font-weight:400;margin-bottom:20px}
+footer a{color:#ddd}
+@media(max-width:650px){
+  header{align-items:flex-start;gap:20px;flex-direction:column}
+  nav a{margin:0 12px 0 0}
+  .projects{grid-template-columns:1fr}
+  .hero{padding:75px 8%}
 }
 </style>
 </head>
-
 <body>
-<div class="container">
 
 <header>
-  <div class="logo">YOUR NAME.</div>
+  <div class="logo">李健萍</div>
   <nav>
-    <a href=" ">WORK</a >
-    <a href="#about">ABOUT</a >
-    <a href="#contact">CONTACT</a >
+    <a href="#work">作品</a>
+    <a href="#about">关于</a>
+    <a href="#contact">联系</a>
   </nav>
 </header>
 
 <div class="hero">
-  <p>DESIGN PORTFOLIO · 2026</p >
-  <h1>Ideas into<br>meaningful<br>design<span>.</span></h1>
-  <div class="intro">
-    你好，我是李健萍。<br>
-    一名热爱视觉表达与创意设计的设计师。
-    这里展示我的设计作品与创作过程。
-  </div>
+  <small>DESIGN PORTFOLIO · 2026</small>
+  <h1>李健萍</h1>
+  <p>视觉设计师 / 设计作品集</p>
+  <p>用设计记录灵感，用视觉表达想法。</p>
 </div>
 
 <section id="work">
-  <h2 class="section-title">Selected Works</h2>
+  <h2 class="section-title">Selected Works / 精选作品</h2>
 
+  <h3 class="section-title">01 文创设计</h3>
   <div class="projects">
-
     <div class="project">
-      < img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900" alt="项目一">
-      <h3>Brand Identity</h3>
-      <p>文创设计 · 2026</p >
+      <img src="images/cultural.jpg" alt="文创设计作品">
+      <h3>文创设计作品</h3>
+      <p>Cultural & Creative Design</p>
     </div>
+  </div>
 
+  <h3 class="section-title" style="margin-top:65px">02 插画设计</h3>
+  <div class="projects">
     <div class="project">
-      < img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=900" alt="项目二">
-      <h3>Visual Design</h3>
-      <p>插画设计 · 2026</p >
+      <img src="images/illustration.jpg" alt="插画设计作品">
+      <h3>插画设计作品</h3>
+      <p>Illustration Design</p>
     </div>
+  </div>
 
+  <h3 class="section-title" style="margin-top:65px">03 详情设计</h3>
+  <div class="projects">
     <div class="project">
-      < img src="https://images.unsplash.com/photo-1559028006-448665bd7c7f?w=900" alt="项目三">
-      <h3>Editorial Design</h3>
-      <p>品牌视觉设计 · 2026</p >
+      <img src="images/detail.jpg" alt="详情设计作品">
+      <h3>详情设计作品</h3>
+      <p>Product Detail Design</p>
     </div>
+  </div>
 
+  <h3 class="section-title" style="margin-top:65px">04 品牌视觉设计</h3>
+  <div class="projects">
     <div class="project">
-      < img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=900" alt="项目四">
-      <h3>Creative Project</h3>
-      <p>物料设计 · 2026</p >
+      <img src="images/brand.jpg" alt="品牌视觉设计作品">
+      <h3>品牌视觉设计作品</h3>
+      <p>Brand Visual Identity</p>
     </div>
+  </div>
 
+  <h3 class="section-title" style="margin-top:65px">05 物料设计</h3>
+  <div class="projects">
+    <div class="project">
+      <img src="images/material.jpg" alt="物料设计作品">
+      <h3>物料设计作品</h3>
+      <p>Marketing Materials Design</p>
+    </div>
   </div>
 </section>
 
 <section class="about" id="about">
-  <h2 class="section-title">About Me</h2>
+  <h2>About Me / 关于我</h2>
   <p>
-    我是一名专注于视觉设计与创意表达的设计师。
-    擅长品牌视觉、平面设计与版式设计。
-    希望通过设计传递美感与价值。
-  </p >
+    你好，我是李健萍。</p>
+  <p>
+    一名热爱视觉表达与创意设计的设计师。
+    专注于文创设计、插画设计、详情设计、
+    品牌视觉设计及物料设计。
+  </p>
 </section>
 
-<section class="contact" id="contact">
-  <h2>Let's work<br>together.</h2>
-  <a href="mailto:your@email.com">
-    your@email.com
-  </a >
-</section>
-
-<footer>
-  © 2026 YOUR NAME. ALL RIGHTS RESERVED.
+<footer id="contact">
+  <h2>Let's Connect.</h2>
+  <p>欢迎交流设计与合作。</p>
+  <p style="margin-top:20px">Email：请替换成你的邮箱</p>
+  <p style="margin-top:35px;color:#888;font-size:12px">
+    © 2026 李健萍 Design Portfolio
+  </p>
 </footer>
 
-</div>
 </body>
 </html>
