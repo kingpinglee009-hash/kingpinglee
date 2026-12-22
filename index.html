@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>李健萍 | 个人作品集</title>
+<title>李健萍 | Visual Portfolio</title>
 
 <style>
 * {
@@ -13,213 +13,469 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  background: #f7f5f0;
-  color: #292821;
-  font-family: "Microsoft YaHei", sans-serif;
+  background: #fff;
+  color: #111;
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+  overflow-x: hidden;
 }
 
-header {
-  padding: 30px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid #ddd8cf;
-}
-
-.logo {
-  font-size: 24px;
-  letter-spacing: 5px;
-}
-
-nav a {
-  text-decoration: none;
-  color: #444;
-  margin-left: 25px;
-  font-size: 13px;
-}
+/* ===== 顶部封面 ===== */
 
 .hero {
-  padding: 100px 8%;
-}
-
-.hero small {
-  letter-spacing: 4px;
-  color: #999;
-}
-
-.hero h1 {
-  font-size: clamp(55px, 9vw, 100px);
-  font-weight: 400;
-  margin: 25px 0;
-  letter-spacing: 8px;
-}
-
-.hero p {
-  color: #777;
-  line-height: 2;
-  font-size: 15px;
-}
-
-.hero-block {
-  margin: 0 8% 90px;
-  background: #e6ded1;
-  padding: 55px;
-  min-height: 260px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.hero-block h2 {
-  font-size: 48px;
-  font-weight: 400;
-  line-height: 1.5;
-}
-
-.circle {
-  width: 180px;
-  height: 180px;
-  border-radius: 50%;
-  background: #c7b7a1;
-}
-
-section {
-  padding: 60px 8%;
-}
-
-.section-title {
-  font-size: 30px;
-  font-weight: 400;
-  margin-bottom: 40px;
-}
-
-.category {
-  margin-bottom: 75px;
-}
-
-.category h3 {
-  font-size: 23px;
-  font-weight: 400;
-  margin-bottom: 25px;
-}
-
-.category h3 span {
-  color: #a99a85;
-  font-family: Georgia, serif;
-  margin-right: 15px;
-}
-
-.projects {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 25px;
-}
-
-.project {
+  min-height: 590px;
+  height: 90vh;
+  max-height: 850px;
+  background: #101010;
+  color: white;
+  position: relative;
   overflow: hidden;
 }
 
-.project img {
-  width: 100%;
-  height: 300px;
-  object-fit: cover;
-  display: block;
-  background: #e5dfd5;
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.65), rgba(0,0,0,.08)),
+    url("images/hero.jpg") center 40% / cover no-repeat;
+  opacity: .9;
 }
 
-.project h4 {
-  font-size: 16px;
-  font-weight: 400;
-  margin-top: 15px;
-}
-
-.project p {
-  font-size: 12px;
-  color: #999;
-  margin-top: 8px;
-}
-
-.color-block {
-  height: 300px;
+.topbar {
+  position: relative;
+  z-index: 2;
   display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 35px;
-  letter-spacing: 5px;
-  color: #51483e;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 35px 4%;
 }
 
-.block1 { background: #e5d9c9; }
-.block2 { background: #d8dfd9; }
-.block3 { background: #e8d8d4; }
-.block4 { background: #d9d8c9; }
-.block5 { background: #ddd8ce; }
+.logo-small {
+  font-size: 11px;
+  line-height: 1.5;
+  letter-spacing: 1px;
+}
+
+.logo-small strong {
+  display: block;
+  font-size: 20px;
+  margin-top: 12px;
+}
+
+.top-info {
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.top-nav {
+  display: flex;
+  gap: 30px;
+}
+
+.top-nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  transition: opacity .3s;
+}
+
+.top-nav a:hover {
+  opacity: .5;
+}
+
+.hero-title {
+  position: absolute;
+  z-index: 2;
+  top: 34%;
+  left: 26%;
+  max-width: 620px;
+}
+
+.hero-title .en {
+  font-size: 12px;
+  letter-spacing: 4px;
+  margin-bottom: 18px;
+}
+
+.hero-title h1 {
+  font-size: clamp(42px, 7vw, 88px);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -3px;
+}
+
+.hero-title h2 {
+  font-size: clamp(18px, 2.5vw, 30px);
+  font-weight: 400;
+  margin-top: 20px;
+}
+
+.hero-title .sub {
+  margin-top: 20px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #ccc;
+}
+
+.hero-card {
+  position: absolute;
+  z-index: 2;
+  width: 21%;
+  height: 160px;
+  object-fit: cover;
+  border: 1px solid rgba(255,255,255,.15);
+}
+
+.hero-card.left {
+  left: 2%;
+  top: 45%;
+}
+
+.hero-card.right {
+  right: 2%;
+  top: 45%;
+}
+
+.hero-bottom {
+  position: absolute;
+  z-index: 2;
+  bottom: 30px;
+  left: 4%;
+  right: 4%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #ccc;
+}
+
+/* ===== 作品墙 ===== */
+
+.portfolio {
+  padding: 45px 4% 80px;
+  background: #fff;
+}
+
+.section-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: .5px;
+}
+
+.section-top span:last-child {
+  font-size: 12px;
+}
+
+.gallery {
+  height: 690px;
+  max-width: 1200px;
+  margin: 30px auto 0;
+  position: relative;
+}
+
+.work {
+  position: absolute;
+  width: 19%;
+  overflow: hidden;
+  border-radius: 7px;
+  background: #eee;
+  box-shadow: 0 8px 25px rgba(0,0,0,.08);
+  transition: transform .4s, box-shadow .4s;
+}
+
+.work:hover {
+  transform: translateY(-12px) scale(1.04);
+  box-shadow: 0 18px 35px rgba(0,0,0,.16);
+  z-index: 10;
+}
+
+.work img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.work-1 {
+  left: 2%;
+  top: 25%;
+  height: 170px;
+}
+
+.work-2 {
+  left: 17%;
+  top: 10%;
+  height: 190px;
+}
+
+.work-3 {
+  left: 34%;
+  top: 5%;
+  height: 210px;
+}
+
+.work-4 {
+  left: 52%;
+  top: 15%;
+  height: 185px;
+}
+
+.work-5 {
+  left: 72%;
+  top: 25%;
+  height: 170px;
+}
+
+.work-6 {
+  left: 12%;
+  top: 52%;
+  height: 170px;
+}
+
+.work-7 {
+  left: 32%;
+  top: 55%;
+  height: 190px;
+}
+
+.work-8 {
+  left: 55%;
+  top: 52%;
+  height: 175px;
+}
+
+.work-9 {
+  left: 76%;
+  top: 55%;
+  height: 165px;
+}
+
+.center-label {
+  position: absolute;
+  z-index: 5;
+  top: 47%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 15px 27px;
+  background: #171717;
+  color: white;
+  border-radius: 50px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+/* ===== 分类导航 ===== */
+
+.category-section {
+  padding: 30px 4% 100px;
+}
+
+.category-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.category-heading h2 {
+  font-size: 28px;
+}
+
+.category-heading span {
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.category-list {
+  border-top: 1px solid #222;
+}
+
+.category {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 27px 5px;
+  border-bottom: 1px solid #ddd;
+  text-decoration: none;
+  color: #111;
+  transition: padding .3s, background .3s;
+}
+
+.category:hover {
+  padding-left: 20px;
+  background: #f5f5f5;
+}
+
+.category-name {
+  font-size: clamp(20px, 3vw, 34px);
+  font-weight: 600;
+}
+
+.category-en {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #888;
+}
+
+.category-arrow {
+  font-size: 23px;
+}
+
+/* ===== 关于我 ===== */
 
 .about {
-  background: #ebe7df;
-  padding: 75px 8%;
-  line-height: 2.2;
+  background: #111;
+  color: white;
+  padding: 90px 7%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-label {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #999;
+  margin-bottom: 25px;
 }
 
 .about h2 {
-  font-size: 30px;
-  font-weight: 400;
-  margin-bottom: 20px;
+  font-size: clamp(36px, 5vw, 65px);
+  line-height: 1.15;
+  margin-bottom: 25px;
+}
+
+.about p {
+  color: #aaa;
+  font-size: 13px;
+  line-height: 2;
+  max-width: 450px;
+}
+
+.about-image {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  background: #333;
+}
+
+/* ===== 联系方式 ===== */
+
+.contact {
+  padding: 70px 4%;
+}
+
+.contact h2 {
+  font-size: clamp(40px, 7vw, 85px);
+  margin: 35px 0;
+  letter-spacing: -3px;
+}
+
+.contact-bottom {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+  font-size: 12px;
 }
 
 footer {
-  background: #292821;
-  color: white;
-  padding: 70px 8%;
+  background: #111;
+  color: #999;
+  padding: 20px 4%;
+  font-size: 10px;
+  display: flex;
+  justify-content: space-between;
 }
 
-footer h2 {
-  font-size: 38px;
-  font-weight: 400;
-  margin-bottom: 20px;
-}
+/* ===== 手机端适配 ===== */
 
-footer p {
-  color: #ccc;
-  line-height: 2;
-}
-
-@media(max-width:650px) {
-  header {
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  nav a {
-    margin: 0 8px;
-  }
-
+@media (max-width: 700px) {
   .hero {
-    padding: 70px 8%;
+    height: 720px;
+    min-height: 720px;
   }
 
-  .hero-block {
-    padding: 30px;
-    margin-bottom: 60px;
+  .topbar {
+    padding: 25px 5%;
   }
 
-  .hero-block h2 {
-    font-size: 30px;
+  .top-nav {
+    gap: 12px;
   }
 
-  .circle {
-    width: 90px;
-    height: 90px;
+  .top-nav a {
+    font-size: 10px;
   }
 
-  .projects {
+  .hero-title {
+    left: 8%;
+    top: 32%;
+  }
+
+  .hero-card {
+    width: 36%;
+    height: 110px;
+    top: 65%;
+  }
+
+  .hero-card.right {
+    top: 73%;
+  }
+
+  .hero-bottom {
+    bottom: 15px;
+    font-size: 8px;
+  }
+
+  .gallery {
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .work {
+    position: relative;
+    width: 100%;
+    height: 180px;
+    left: auto;
+    top: auto;
+  }
+
+  .work:nth-child(3n) {
+    height: 230px;
+  }
+
+  .center-label {
+    display: none;
+  }
+
+  .category-section {
+    padding-top: 55px;
+  }
+
+  .about {
     grid-template-columns: 1fr;
+    gap: 35px;
   }
 
-  .project img,
-  .color-block {
+  .about-image {
     height: 260px;
+  }
+
+  .contact-bottom {
+    gap: 20px;
+    flex-wrap: wrap;
   }
 }
 </style>
@@ -227,129 +483,187 @@ footer p {
 
 <body>
 
-<header>
-  <div class="logo">李健萍</div>
-  <nav>
-    <a href="#works">作品</a>
-    <a href="#about">关于我</a>
-    <a href="#contact">联系</a>
-  </nav>
-</header>
+<!-- 首屏封面 -->
+<section class="hero" id="home">
 
-<div class="hero">
-  <small>DESIGN PORTFOLIO · 2026</small>
-  <h1>李健萍</h1>
-  <p>视觉设计师 / 个人作品集</p>
-  <p>用创意表达想法，用设计记录美好。</p>
-</div>
+  <div class="hero-bg"></div>
 
-<div class="hero-block">
-  <h2>用视觉<br>探索更多可能</h2>
-  <div class="circle"></div>
-</div>
-
-<section id="works">
-  <h2 class="section-title">精选作品 / SELECTED WORKS</h2>
-
-  <div class="category">
-    <h3><span>01</span>文创设计</h3>
-    <div class="projects">
-      <div class="project">
-        <div class="color-block block1">文创设计</div>
-        <h4>文创主题作品</h4>
-        <p>Cultural & Creative Design</p>
-      </div>
-      <div class="project">
-        <img src="images/cultural-02.jpg" alt="文创作品">
-        <h4>文创延展设计</h4>
-        <p>Creative Project</p>
-      </div>
+  <header class="topbar">
+    <div class="logo-small">
+      LI JIANPING<br>
+      VISUAL DESIGNER
+      <strong>DESIGN</strong>
     </div>
+
+    <div class="top-info">PORTFOLIO · 2026</div>
+
+    <nav class="top-nav">
+      <a href="#home">HOME</a>
+      <a href="#works">WORKS</a>
+      <a href="#about">ABOUT</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <div class="hero-title">
+    <div class="en">VISUAL DESIGN · CREATIVE PORTFOLIO</div>
+    <h1>李健萍<br>设计作品集</h1>
+    <h2>创造视觉 · 探索设计的更多可能</h2>
+    <div class="sub">GRAPHIC DESIGN / BRANDING / ILLUSTRATION</div>
   </div>
 
-  <div class="category">
-    <h3><span>02</span>插画设计</h3>
-    <div class="projects">
-      <div class="project">
-        <div class="color-block block2">插画设计</div>
-        <h4>主题插画</h4>
-        <p>Illustration Design</p>
-      </div>
-      <div class="project">
-        <img src="images/illustration-02.jpg" alt="插画作品">
-        <h4>创意插画</h4>
-        <p>Creative Illustration</p>
-      </div>
-    </div>
+  <img class="hero-card left"
+       src="images/hero-left.jpg" alt="封面作品一">
+
+  <img class="hero-card right"
+       src="images/hero-right.jpg" alt="封面作品二">
+
+  <div class="hero-bottom">
+    <span>CREATIVE DESIGNER</span>
+    <span>SELECTED WORKS · 2026</span>
   </div>
 
-  <div class="category">
-    <h3><span>03</span>详情设计</h3>
-    <div class="projects">
-      <div class="project">
-        <div class="color-block block3">详情设计</div>
-        <h4>产品详情设计</h4>
-        <p>Product Detail Design</p>
-      </div>
-      <div class="project">
-        <img src="images/detail-02.jpg" alt="详情设计作品">
-        <h4>产品视觉展示</h4>
-        <p>Visual Presentation</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="category">
-    <h3><span>04</span>品牌视觉设计</h3>
-    <div class="projects">
-      <div class="project">
-        <div class="color-block block4">品牌视觉</div>
-        <h4>品牌形象设计</h4>
-        <p>Brand Visual Identity</p>
-      </div>
-      <div class="project">
-        <img src="images/brand-02.jpg" alt="品牌视觉作品">
-        <h4>品牌视觉延展</h4>
-        <p>Brand Extension</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="category">
-    <h3><span>05</span>物料设计</h3>
-    <div class="projects">
-      <div class="project">
-        <div class="color-block block5">物料设计</div>
-        <h4>宣传物料设计</h4>
-        <p>Marketing Materials</p>
-      </div>
-      <div class="project">
-        <img src="images/material-02.jpg" alt="物料设计作品">
-        <h4>活动视觉物料</h4>
-        <p>Visual Materials</p>
-      </div>
-    </div>
-  </div>
 </section>
 
+<!-- 作品拼贴墙 -->
+<section class="portfolio" id="works">
+
+  <div class="section-top">
+    <span>LJP_2026</span>
+    <span>DESIGNER PORTFOLIO</span>
+  </div>
+
+  <div class="gallery">
+
+    <a class="work work-1" href="#cultural">
+      <img src="images/work-01.jpg" alt="文创设计作品">
+    </a>
+
+    <a class="work work-2" href="#illustration">
+      <img src="images/work-02.jpg" alt="插画设计作品">
+    </a>
+
+    <a class="work work-3" href="#detail">
+      <img src="images/work-03.jpg" alt="详情设计作品">
+    </a>
+
+    <a class="work work-4" href="#brand">
+      <img src="images/work-04.jpg" alt="品牌视觉作品">
+    </a>
+
+    <a class="work work-5" href="#material">
+      <img src="images/work-05.jpg" alt="物料设计作品">
+    </a>
+
+    <a class="work work-6" href="#cultural">
+      <img src="images/work-06.jpg" alt="创意设计作品">
+    </a>
+
+    <a class="work work-7" href="#illustration">
+      <img src="images/work-07.jpg" alt="插画作品">
+    </a>
+
+    <a class="work work-8" href="#brand">
+      <img src="images/work-08.jpg" alt="品牌作品">
+    </a>
+
+    <a class="work work-9" href="#material">
+      <img src="images/work-09.jpg" alt="物料作品">
+    </a>
+
+    <div class="center-label">▶ VIEW PORTFOLIO</div>
+
+  </div>
+
+  <div class="section-top">
+    <span>EXCLUSIVE CONTENT</span>
+    <span>COLLECTION</span>
+  </div>
+
+</section>
+
+<!-- 五大作品分类 -->
+<section class="category-section">
+
+  <div class="category-heading">
+    <h2>精选作品分类</h2>
+    <span>SELECTED PROJECTS / 05</span>
+  </div>
+
+  <div class="category-list">
+
+    <a class="category" id="cultural" href="#contact">
+      <span class="category-name">01 / 文创设计</span>
+      <span class="category-en">CULTURAL & CREATIVE</span>
+      <span class="category-arrow">↗</span>
+    </a>
+
+    <a class="category" id="illustration" href="#contact">
+      <span class="category-name">02 / 插画设计</span>
+      <span class="category-en">ILLUSTRATION</span>
+      <span class="category-arrow">↗</span>
+    </a>
+
+    <a class="category" id="detail" href="#contact">
+      <span class="category-name">03 / 详情设计</span>
+      <span class="category-en">PRODUCT DETAIL</span>
+      <span class="category-arrow">↗</span>
+    </a>
+
+    <a class="category" id="brand" href="#contact">
+      <span class="category-name">04 / 品牌视觉设计</span>
+      <span class="category-en">BRAND IDENTITY</span>
+      <span class="category-arrow">↗</span>
+    </a>
+
+    <a class="category" id="material" href="#contact">
+      <span class="category-name">05 / 物料设计</span>
+      <span class="category-en">VISUAL MATERIALS</span>
+      <span class="category-arrow">↗</span>
+    </a>
+
+  </div>
+
+</section>
+
+<!-- 关于我 -->
 <section class="about" id="about">
-  <h2>About Me / 关于我</h2>
-  <p>
-    你好，我是李健萍。<br>
-    一名热爱视觉表达与创意设计的设计师。<br>
-    专注于文创设计、插画设计、详情设计、
-    品牌视觉设计及物料设计。<br>
-    希望通过设计，让每一个创意都拥有独特的表达。
-  </p>
+
+  <div>
+    <div class="about-label">ABOUT THE DESIGNER / 01</div>
+    <h2>Design is<br>my language.</h2>
+    <p>
+      你好，我是李健萍，一名视觉设计爱好者。
+      这里记录我的创意探索、视觉实验与设计作品。
+      希望通过色彩、图形与创意表达，
+      创造具有独特气质的视觉体验。
+    </p>
+  </div>
+
+  <img class="about-image"
+       src="images/about.jpg"
+       alt="设计师个人作品">
+
 </section>
 
-<footer id="contact">
-  <h2>Let's Connect.</h2>
-  <p>欢迎交流设计与合作。</p>
-  <p>邮箱：请替换成你的邮箱</p>
-  <p style="margin-top:40px;font-size:12px;color:#999">
-    © 2026 李健萍 Design Portfolio
-  </p>
+<!-- 联系方式 -->
+<section class="contact" id="contact">
+
+  <div class="about-label">LET'S CREATE SOMETHING</div>
+
+  <h2>THANK<br>YOU.</h2>
+
+  <div class="contact-bottom">
+    <span>李健萍 / VISUAL DESIGNER</span>
+    <span>EMAIL：1064756634@qq.com</span>
+    <span>© 2026 PORTFOLIO</span>
+  </div>
+
+</section>
+
+<footer>
+  <span>LI JIANPING DESIGN PORTFOLIO</span>
+  <span>MADE WITH CREATIVITY</span>
 </footer>
 
 </body>
